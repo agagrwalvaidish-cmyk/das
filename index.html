@@ -4,34 +4,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adventure Park Challenge</title>
+    <title>My Nature Explorer</title>
 
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <style>
         body {
-            background-color: #fff8e7;
+            background-color: #f0f8f0;
         }
 
-        .hero {
-            background: linear-gradient(120deg, #ff7b00, #ffca28);
-            color: white;
-            padding: 65px 20px;
-            text-align: center;
+        .nature-header {
+            background: linear-gradient(120deg, #14532d, #4caf50);
         }
 
-        .adventure-card {
-            border: none;
-            border-radius: 15px;
+        .nature-card {
             transition: 0.3s;
+            height: 100%;
         }
 
-        .adventure-card:hover {
+        .nature-card:hover {
             transform: translateY(-6px);
         }
 
-        .adventure-icon {
+        .nature-icon {
             font-size: 55px;
         }
     </style>
@@ -39,10 +35,16 @@
 
 <body>
 
+    <!-- Full Width Header -->
+    <header class="nature-header text-white text-center py-5 px-3">
+        <h1 class="display-3 fw-bold">🌿 My Nature Explorer</h1>
+        <p class="lead mb-0">Discover the beauty of our amazing planet!</p>
+    </header>
+
     <!-- Navigation Bar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="#">🏕️ Adventure Park</a>
+            <a class="navbar-brand fw-bold" href="#">Nature Explorer</a>
 
             <button class="navbar-toggler" type="button"
                 data-bs-toggle="collapse" data-bs-target="#navMenu">
@@ -51,120 +53,143 @@
 
             <div class="collapse navbar-collapse" id="navMenu">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#activities">Activities</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#challenge">Challenge</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#explore">Explore</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <h1 class="display-3 fw-bold">Adventure Park Challenge!</h1>
-        <p class="lead">Explore, Play, Discover and Have Fun!</p>
-        <p><strong>Are you ready for an exciting adventure?</strong></p>
-        <a href="#activities" class="btn btn-dark btn-lg">Explore Activities</a>
-    </section>
+    <!-- Centered Content Container -->
+    <main class="container my-5">
 
-    <!-- Introduction -->
-    <div class="container text-center my-5">
-        <h2 class="text-warning fw-bold">Welcome to Adventure Park</h2>
+        <div class="text-center mb-5">
+            <h2 class="text-success fw-bold">Explore the Natural World</h2>
+            <p class="text-secondary fs-5">
+                Nature gives us fresh air, beautiful landscapes and wonderful wildlife.
+                Let's learn more about it!
+            </p>
+        </div>
 
-        <p class="fs-5">
-            Welcome to the place where <strong>fun never ends!</strong>
-            Enjoy exciting activities and create unforgettable memories.
-        </p>
+        <!-- Nature Cards -->
+        <div class="row g-4" id="explore">
 
-        <p>
-            <em>Challenge yourself, discover your courage,</em>
-            and enjoy every moment!
-        </p>
-
-        <p>
-            <u>Adventure is waiting for you!</u>
-        </p>
-    </div>
-
-    <!-- Activities -->
-    <div class="container my-5" id="activities">
-        <h2 class="text-center fw-bold mb-4">Our Exciting Activities</h2>
-
-        <div class="row g-4">
-
+            <!-- Forest Card -->
             <div class="col-12 col-md-6 col-lg-4">
-                <div class="card adventure-card shadow text-center p-4">
-                    <div class="adventure-icon">🧗</div>
-                    <h3 class="card-title text-primary">Rock Climbing</h3>
-                    <p class="card-text">
-                        Test your strength and reach the top!
-                    </p>
-                    <p><strong>Be brave. Keep climbing!</strong></p>
+                <div class="card nature-card shadow-sm border-success border-2">
+                    <div class="card-body text-center p-4">
+                        <div class="nature-icon">🌳</div>
+                        <h3 class="card-title text-success">Forests</h3>
+                        <p class="card-text">
+                            Forests provide oxygen, shelter for animals
+                            and help maintain the balance of nature.
+                        </p>
+                        <span class="badge bg-success">Green Earth</span>
+                    </div>
                 </div>
             </div>
 
+            <!-- Mountains Card -->
             <div class="col-12 col-md-6 col-lg-4">
-                <div class="card adventure-card shadow text-center p-4">
-                    <div class="adventure-icon">🌊</div>
-                    <h3 class="card-title text-info">Water Adventure</h3>
-                    <p class="card-text">
-                        Enjoy refreshing water activities with friends.
-                    </p>
-                    <p><em>Make a splash!</em></p>
+                <div class="card nature-card shadow-sm border-primary border-2">
+                    <div class="card-body text-center p-4">
+                        <div class="nature-icon">⛰️</div>
+                        <h3 class="card-title text-primary">Mountains</h3>
+                        <p class="card-text">
+                            Mountains are beautiful natural formations
+                            that are home to many plants and animals.
+                        </p>
+                        <span class="badge bg-primary">High Peaks</span>
+                    </div>
                 </div>
             </div>
 
+            <!-- Oceans Card -->
             <div class="col-12 col-md-6 col-lg-4">
-                <div class="card adventure-card shadow text-center p-4">
-                    <div class="adventure-icon">🌳</div>
-                    <h3 class="card-title text-success">Nature Trail</h3>
-                    <p class="card-text">
-                        Explore beautiful nature and discover new things.
-                    </p>
-                    <p><u>Discover the outdoors!</u></p>
+                <div class="card nature-card shadow-sm border-info border-2">
+                    <div class="card-body text-center p-4">
+                        <div class="nature-icon">🌊</div>
+                        <h3 class="card-title text-info">Oceans</h3>
+                        <p class="card-text">
+                            Oceans cover much of our planet and support
+                            an amazing variety of marine life.
+                        </p>
+                        <span class="badge bg-info text-dark">Blue Planet</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wildlife Card -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card nature-card shadow-sm border-warning border-2">
+                    <div class="card-body text-center p-4">
+                        <div class="nature-icon">🦁</div>
+                        <h3 class="card-title text-warning">Wildlife</h3>
+                        <p class="card-text">
+                            Animals play important roles in ecosystems.
+                            Every species deserves protection.
+                        </p>
+                        <span class="badge bg-warning text-dark">Wild Life</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Flowers Card -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card nature-card shadow-sm border-danger border-2">
+                    <div class="card-body text-center p-4">
+                        <div class="nature-icon">🌸</div>
+                        <h3 class="card-title text-danger">Flowers</h3>
+                        <p class="card-text">
+                            Flowers add colour to nature and help
+                            many plants reproduce.
+                        </p>
+                        <span class="badge bg-danger">Beautiful Nature</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rivers Card -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card nature-card shadow-sm border-secondary border-2">
+                    <div class="card-body text-center p-4">
+                        <div class="nature-icon">🏞️</div>
+                        <h3 class="card-title text-secondary">Rivers</h3>
+                        <p class="card-text">
+                            Rivers provide fresh water and support
+                            people, plants and animals.
+                        </p>
+                        <span class="badge bg-secondary">Fresh Water</span>
+                    </div>
                 </div>
             </div>
 
         </div>
-    </div>
 
-    <!-- Challenge Section -->
-    <section class="container my-5 text-center" id="challenge">
-        <div class="p-5 bg-warning rounded-4">
-            <h2 class="fw-bold">🏆 The Adventure Challenge</h2>
-
+        <!-- About Section -->
+        <section class="bg-success-subtle border border-success rounded-4 p-4 p-md-5 mt-5 text-center" id="about">
+            <h2 class="text-success fw-bold">Protect Our Nature!</h2>
             <p class="fs-5">
-                Complete the activities, work as a team,
-                and become an <strong>Adventure Champion!</strong>
+                Plant trees, save water, reduce pollution and protect wildlife.
+                Small actions can make a big difference.
             </p>
+            <button class="btn btn-success btn-lg">Go Green 🌱</button>
+        </section>
 
-            <p class="lead">
-                <mark>Believe in yourself and enjoy the journey!</mark>
-            </p>
+    </main>
 
-            <button class="btn btn-dark btn-lg">Join the Challenge</button>
-        </div>
-    </section>
-
-    <!-- Typography Examples -->
-    <section class="container my-5">
-        <h2 class="text-center text-danger">Typography Corner</h2>
-
-        <h1>Heading 1</h1>
-        <h2>Heading 2</h2>
-        <h3>Heading 3</h3>
-
-        <p>This is a normal paragraph.</p>
-        <p><b>This text is bold.</b></p>
-        <p><i>This text is italic.</i></p>
-        <p><u>This text is underlined.</u></p>
-        <p><mark>This text is highlighted.</mark></p>
-        <p><small>This is smaller text.</small></p>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-dark text-white text-center p-3">
-        <p class="mb-0">© 2026 Adventure Park Challenge | Adventure Awaits!</p>
+    <!-- Full Width Footer -->
+    <footer class="bg-dark text-white text-center py-4 px-3 mt-5">
+        <h5>🌍 My Nature Explorer</h5>
+        <p class="mb-0">Explore Nature • Protect Earth • Save Our Future</p>
+        <small>© 2026 My Nature Explorer</small>
     </footer>
 
     <!-- Bootstrap JavaScript -->
